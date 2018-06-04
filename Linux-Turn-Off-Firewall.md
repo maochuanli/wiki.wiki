@@ -1,9 +1,10 @@
 ## CentOS6
 > https://www.cyberciti.biz/faq/disable-linux-firewall-under-centos-rhel-fedora/
+
 ```bash
-# service iptables save
-# service iptables stop
-# chkconfig iptables off
+service iptables save
+service iptables stop
+chkconfig iptables off
 ```
 
 
