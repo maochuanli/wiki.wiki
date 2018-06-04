@@ -1,9 +1,3 @@
- * [[Moin Wiki Syntax]]
- * [[Show MSSQL databases]]
- * [[JavaScript: How to replace a string globally]]
- * [[Emacs toggle line wrap]]
-
-
 # Kiwiplan Products Related
  * [[How to purge ESP Database]]
  * [[Automatic Upgrade ESP Database]]
@@ -18,6 +12,9 @@
 # Java
  * [[Maven Skip Tests]]
 
+# JavaScript/JScript
+ * [[JavaScript: How to replace a string globally]]
+
 # Linux
  * [[Linux support for 32-bit executables]]
  * [[Linux Turn Off Firewall]]
@@ -27,15 +24,17 @@
  * [[Debian Locale and Timezone Setting]]
  * [[Enable/Disable Ping Respone]]
 
-# MySQL/MariaDB
+# MSSQL/MySQL/MariaDB
  * [[Switch MySQL database with Ian's Magic Script]]
  * [[Change root account password]]
+ * [[Show MSSQL databases]]
 
 # Misc
  * [[Linux Pipe Audio Output to Input]]
  * [[SVN commands]]
  * [[Free WWW Let's Encrypt certificates]]
  * [[git template files]]
+ * [[Emacs toggle line wrap]]
 
 # Python Snippets
  * [[Python Extract Files from Tar.Gz files]]
