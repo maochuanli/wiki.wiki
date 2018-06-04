@@ -14,11 +14,11 @@ Signed-off-by: Mao Chuan Li <mao.chuan.li@gmail.com>
 [push]
 	default = simple
 [user]
-	name = Mao Li
-	email = mao.li@kiwiplan.co.nz
+	name = Mao Chuan Li
+	email = mao.chuan.li@gmail.com
 [core]
-	editor = notepad
+	editor = emacs
 [commit]
-	template = c:/git.template
+	template = /home/mao/git.template
 
 ```
