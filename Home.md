@@ -4,7 +4,7 @@
  * [[Emacs toggle line wrap]]
 
 
-= Kiwiplan Products Related =
+# Kiwiplan Products Related
  * [[How to purge ESP Database]]
  * [[Automatic Upgrade ESP Database]]
  * [[Plant Performance Web Jar Update for Special Plant Code]]
@@ -12,13 +12,13 @@
  * [[ESP Log Directory]]
  * [[Sheetplant Azure Env Setup Notes]]
 
-= Windows =
+# Windows 
  * [[Turn On/Off UAC]]
 
-= Java =
+# Java
  * [[Maven Skip Tests]]
 
-= Linux =
+# Linux
  * [[Linux support for 32-bit executables]]
  * [[Linux Turn Off Firewall]]
  * [[SSH Tunnel Local vs Remote]]
@@ -27,17 +27,17 @@
  * [[Debian Locale and Timezone Setting]]
  * [[Enable/Disable Ping Respone]]
 
-= MySQL/MariaDB =
+# MySQL/MariaDB
  * [[Switch MySQL database with Ian's Magic Script]]
  * [[Change root account password]]
 
-= Misc =
+# Misc
  * [[Linux Pipe Audio Output to Input]]
  * [[SVN commands]]
  * [[Free WWW Let's Encrypt certificates]]
  * [[git template files]]
 
-= Python Snippets =
+# Python Snippets
  * [[Python Extract Files from Tar.Gz files]]
  * [[Install Python Windows API Module]]
  * [[Python Google Vision API]]
