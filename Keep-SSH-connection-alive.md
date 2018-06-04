@@ -1,0 +1,8 @@
+> https://superuser.com/questions/37738/how-to-reliably-keep-an-ssh-tunnel-open
+
+# autossh
+
+Sounds like you need autossh. This will monitor an ssh tunnel and restart it as needed. We've used it for a couple of years and it seems to work well.
+```bash
+autossh -M 20000 -f -N your_public_server -R 1234:localhost:22 -C
+```
