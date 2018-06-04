@@ -13,5 +13,5 @@ auto=yes
 
 # Upgrade from a non-default directory
 ```
-Upgrade.exe applyscriptfolder
+C:\Kiwiplan\EspServ\Upgrade.exe applyscriptfolder
 ```
