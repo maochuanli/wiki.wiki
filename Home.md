@@ -37,6 +37,7 @@
  * [[Free WWW Let's Encrypt certificates]]
  * [[git template files]]
  * [[Emacs toggle line wrap]]
+ * [[UTF8 vs UTF16 vs UTF32]]
 
 # Python Snippets
  * [[Python Extract Files from Tar.Gz files]]
