@@ -43,3 +43,4 @@
  * [[Python Extract Files from Tar.Gz files]]
  * [[Install Python Windows API Module]]
  * [[Python Google Vision API]]
+ * [[Python Code to Exe File]]
