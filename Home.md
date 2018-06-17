@@ -16,6 +16,7 @@
 
 # JavaScript/JScript
  * [[JavaScript: How to replace a string globally]]
+ * [[Run JScript File from command line]]
 
 # Linux
  * [[Linux support for 32-bit executables]]
