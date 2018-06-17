@@ -14,3 +14,5 @@ cscript.echo ( test('hi there') );
 ```
 Wscript hello.js
 ```
+
+* Examples http://www.robvanderwoude.com/sourcecode.php?src=tomorrow_js
