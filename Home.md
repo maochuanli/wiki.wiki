@@ -10,6 +10,7 @@
 
 # Windows 
  * [[Turn On/Off UAC]]
+ * [[Set Environment Variables]]
 
 # Java
  * [[Maven Skip Tests]]
