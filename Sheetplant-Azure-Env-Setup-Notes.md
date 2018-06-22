@@ -9,3 +9,4 @@
         sys.jm.keep.as.is = True
         sys.jm.on = BOARDS,COLOUR,FEEDBCK,JBSPEC,JOBS,LABELDAT,MACHINES,ORDERS,PAPERS,PCSSCH,ROUTING,SHFTDWN,TOOLING,WASTE
 ```
+ * **Remember to delete the extra KIWIOPTIONS elements**
