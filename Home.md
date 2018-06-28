@@ -32,6 +32,7 @@
  * [[Switch MySQL database with Ian's Magic Script]]
  * [[Change root account password]]
  * [[Show MSSQL databases]]
+ * [[Install a specific version of MariaDB]]
 
 # Misc
  * [[Linux Pipe Audio Output to Input]]
