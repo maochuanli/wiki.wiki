@@ -12,6 +12,7 @@
 # Windows 
  * [[Turn On/Off UAC]]
  * [[Set Environment Variables]]
+ * [[Show a domain user's security groups]]
 
 # Java
  * [[Maven Skip Tests]]
