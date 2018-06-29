@@ -20,7 +20,7 @@ gpgcheck=1
 * `yum --enablerepo=mariadb.10.0.32 install mariadb mariadb-server`
 
 # Start up MariaDB Service 
-*  
+* https://www.2daygeek.com/start-stop-restart-enable-reload-mysql-mariadb-server-service-in-linux/#
 ```
 # For Sysvinit Systems, with version less than 10.1.8#
 # service mysql start
