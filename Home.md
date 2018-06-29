@@ -7,6 +7,7 @@
  * [[ESP Database Upgrade path VB File]]
  * [[ESP Log Directory]]
  * [[Sheetplant Azure Env Setup Notes]]
+ * [[ESP Adding Debug info for Domain Login]]
 
 # Windows 
  * [[Turn On/Off UAC]]
