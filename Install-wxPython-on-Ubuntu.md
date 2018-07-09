@@ -1,3 +1,4 @@
+## https://groups.google.com/forum/#!topic/wxpython-users/S1_PU0e5G4I
 1. Install some modules :
 
     - dpkg-dev
