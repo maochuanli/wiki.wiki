@@ -49,3 +49,4 @@
  * [[Install Python Windows API Module]]
  * [[Python Google Vision API]]
  * [[Python Code to Exe File]]
+ * [[Install wxPython on Ubuntu]]
