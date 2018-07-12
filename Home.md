@@ -13,6 +13,7 @@
  * [[Turn On/Off UAC]]
  * [[Set Environment Variables]]
  * [[Show a domain user's security groups]]
+ * [[Setup winrm/wsman service on windows 10]]
 
 # Java
  * [[Maven Skip Tests]]
