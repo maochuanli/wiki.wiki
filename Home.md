@@ -8,6 +8,7 @@
  * [[ESP Log Directory]]
  * [[Sheetplant Azure Env Setup Notes]]
  * [[ESP Adding Debug info for Domain Login]]
+ * [[Turn Off MAP Translation]]
 
 # Windows 
  * [[Turn On/Off UAC]]
