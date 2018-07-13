@@ -1,7 +1,7 @@
 https://groups.google.com/forum/#!topic/Ansible-project/ub5rXv3Jg2c
 
 https://docs.ansible.com/ansible/latest/user_guide/windows_winrm.html#authentication-options
-
+```
 # Via Apt (Ubuntu)
 sudo apt-get install python-dev libkrb5-dev krb5-user
 pip install pywinrm[kerberos]
@@ -26,3 +26,5 @@ pip install requests-kerberos
 pip install requests_kerberos --upgrade
 pip install requests_ntlm
 pip install requests_ntlm --upgrade
+
+```
