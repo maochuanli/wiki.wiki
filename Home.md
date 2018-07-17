@@ -46,6 +46,9 @@
  * [[Emacs toggle line wrap]]
  * [[UTF8 vs UTF16 vs UTF32]]
 
+# Ansible
+ * [[Install the Ansible from source code]]
+
 # Python Snippets
  * [[Python Extract Files from Tar.Gz files]]
  * [[Install Python Windows API Module]]
