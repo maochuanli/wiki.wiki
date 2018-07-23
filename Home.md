@@ -16,6 +16,7 @@
  * [[Show a domain user's security groups]]
  * [[Setup winrm/wsman service on windows 10]]
  * [[Git ignore the ^M at the end of line]]
+ * [[Set up Windows 10 Openssh Server Beta]]
 
 # Java
  * [[Maven Skip Tests]]
