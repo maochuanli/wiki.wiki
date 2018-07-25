@@ -33,6 +33,7 @@
  * [[Find Big Size Files]]
  * [[Debian Locale and Timezone Setting]]
  * [[Enable/Disable Ping Respone]]
+ * [[Show where is a directory mounted NFS or Local FS]]
 
 # MSSQL/MySQL/MariaDB
  * [[Switch MySQL database with Ian's Magic Script]]
