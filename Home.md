@@ -20,6 +20,7 @@
 
 # Java
  * [[Maven Skip Tests]]
+ * [[Dump Java Heap]]
 
 # JavaScript/JScript
  * [[JavaScript: How to replace a string globally]]
