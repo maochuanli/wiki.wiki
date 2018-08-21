@@ -9,5 +9,5 @@ For Ubuntu 16.04 LTS
  sudo add-apt-repository ppa:certbot/certbot -y
  sudo apt-get update
  sudo apt-get install python-certbot-apache -y
-
+ sudo certbot --apache run -d guo.place --register-unsafely-without-email --agree-tos -n
 ```
