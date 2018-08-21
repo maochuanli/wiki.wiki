@@ -22,3 +22,6 @@ Allow from all
 * Create the index.html file: /var/www/html/index.html
 * Enable the wsgi configuration with command: `sudo a2enconf wsgi`
 * Restart apache service: `sudo systemctl restart apache2`
+
+By this stage, accessing the http server with IP address should be working and the upload file will be saved in /tmp directory
+
