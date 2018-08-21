@@ -2,6 +2,7 @@
 * Reboot the EC2 instance
 * Install the required packages:
   `sudo apt install libapache2-mod-wsgi apache2 apache2-bin apache2-data apache2-utils python ssl-cert -y`
+  `sudo a2enmod ssl`
 * By now, the apache service is running at the default port 80
 * Setup apache wsgi
   ```
