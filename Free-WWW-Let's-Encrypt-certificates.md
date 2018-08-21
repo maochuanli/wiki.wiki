@@ -11,3 +11,4 @@ For Ubuntu 16.04 LTS
  sudo apt-get install python-certbot-apache -y
  sudo certbot --apache run -d guo.place --register-unsafely-without-email --agree-tos -n
 ```
+If running out of rate, try with "--staging" parameter for certbot with a root certificate that is not present in browser.
