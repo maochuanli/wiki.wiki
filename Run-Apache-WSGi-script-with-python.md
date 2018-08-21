@@ -20,3 +20,5 @@ Allow from all
 
 * Create the /var/www/python/upload.py processor
 * Create the index.html file: /var/www/html/index.html
+* Enable the wsgi configuration with command: `sudo a2enconf wsgi`
+* Restart apache service: `sudo systemctl restart apache2`
