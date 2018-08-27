@@ -5,4 +5,6 @@
 Sounds like you need autossh. This will monitor an ssh tunnel and restart it as needed. We've used it for a couple of years and it seems to work well.
 ```bash
 autossh -M 20000 -f -N your_public_server -R 1234:localhost:22 -C
+
+autossh -M 20000 -f -N cubie@a.b.c.d -R 2222:localhost:22 -C
 ```
