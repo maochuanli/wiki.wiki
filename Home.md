@@ -41,6 +41,7 @@
  * [[Change root account password]]
  * [[Show MSSQL databases]]
  * [[Install a specific version of MariaDB]]
+ * [[Destroy all Mysql Databases]]
 
 # Misc
  * [[Linux Pipe Audio Output to Input]]
