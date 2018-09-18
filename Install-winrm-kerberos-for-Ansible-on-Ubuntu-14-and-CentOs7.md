@@ -3,13 +3,12 @@ https://groups.google.com/forum/#!topic/Ansible-project/ub5rXv3Jg2c
 https://docs.ansible.com/ansible/latest/user_guide/windows_winrm.html#authentication-options
 ```
 # Run on WSL Debian
+sudo apt-add-repository ppa:ansible/ansible
 sudo apt update
-sudo apt-get install python-dev libkrb5-dev krb5-user python-pip git libffi-dev libssl-dev -y
-sudo apt-get install ansible
+sudo apt-get install python-dev libkrb5-dev krb5-user python-pip git libffi-dev libssl-dev ansible -y
 sudo pip install pywinrm[kerberos]
 git clone  http://nzqatestrepo.kiwiplan.co.nz/gitlab/kiwicloud/kiwi.cloud.web.git
 cd kiwi.cloud.web/cloud.data.home/ansible.workspace/testcomplete/
-kinit sqa@KIWIPLAN.CO.NZ
 ansible-playbook -i tc.inventory UpdateTC.yml  --extra-var "tcgroup=tc8" -e '@tc.vars.json' -v
 
 # Via Apt (Ubuntu)
