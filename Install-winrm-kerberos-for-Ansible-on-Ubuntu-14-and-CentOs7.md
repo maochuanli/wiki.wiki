@@ -3,7 +3,6 @@ https://groups.google.com/forum/#!topic/Ansible-project/ub5rXv3Jg2c
 https://docs.ansible.com/ansible/latest/user_guide/windows_winrm.html#authentication-options
 ```
 # Run on WSL Debian
-sudo apt-add-repository ppa:ansible/ansible
 sudo apt update
 sudo apt-get install python-dev libkrb5-dev krb5-user python-pip git libffi-dev libssl-dev -y
 sudo apt-get install ansible
