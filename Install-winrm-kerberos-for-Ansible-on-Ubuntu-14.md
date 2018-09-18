@@ -28,3 +28,15 @@ pip install requests_ntlm
 pip install requests_ntlm --upgrade
 
 ```
+
+## For centos7 
+```
+sudo yum -y install python-devel krb5-devel krb5-libs krb5-workstation git gcc ansible
+git clone  http://nzqatestrepo.kiwiplan.co.nz/gitlab/kiwicloud/kiwi.cloud.web.git
+sudo pip install pywinrm[kerberos]
+cd kiwi.cloud.web/cloud.data.home/ansible.workspace/testcomplete/
+
+#tc.vars.json is the variable file contains all global variables
+#tcgroup is an extra variable has higher priority than the ones in tc.vars.json file
+ansible-playbook -i tc.inventory UpdateTC.yml  --extra-var "tcgroup=tc8" -e '@tc.vars.json' -v
+```
