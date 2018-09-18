@@ -28,7 +28,11 @@ pip install requests_ntlm
 pip install requests_ntlm --upgrade
 
 ```
-
+### Notice for Ubuntu/Debian OS
+```
+# this may help with some errors
+pip uninstall pyOpenSSL
+```
 ## For centos7 
 ```
 sudo yum -y install python-devel krb5-devel krb5-libs krb5-workstation git gcc ansible
