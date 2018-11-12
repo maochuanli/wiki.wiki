@@ -12,3 +12,8 @@ autossh -M 20000 -f -N -i ~/.ssh/id_rsa -C  -p 8443 cubie@guo.place -R 2222:loca
 ```
 Only '-f' parameter is for autossh, all others are for ssh command
 With '-f' parameter for autossh, password login is not supported. 
+
+-f, leave autossh in background
+
+-N - for ssh, no command execution
+-C - for compression of data
