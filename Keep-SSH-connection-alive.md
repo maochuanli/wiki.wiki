@@ -7,4 +7,8 @@ Sounds like you need autossh. This will monitor an ssh tunnel and restart it as 
 autossh -M 20000 -f -N your_public_server -R 1234:localhost:22 -C
 
 autossh -M 20000 -f -N cubie@a.b.c.d -R 2222:localhost:22 -C
+
+autossh -M 20000 -f -N -i ~/.ssh/id_rsa -C  -p 8443 cubie@guo.place -R 2222:localhost:22
 ```
+Only '-f' parameter is for autossh, all others are for ssh command
+With '-f' parameter for autossh, password login is not supported. 
